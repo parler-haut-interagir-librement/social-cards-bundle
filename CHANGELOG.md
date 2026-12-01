@@ -4,6 +4,21 @@ All notable changes to `phil/social-cards-bundle` will be documented in this fil
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.4-alpha - 2026-12-01
+
+### Changed
+
+- The development requirements accept `phil/media-bundle` 0.3, the minor version of its main branch and no earlier one,
+  so that the package installs on its own beside that bundle.
+
+### Security
+
+- Requires `phil/social-cards` 0.1.2-alpha, which no longer accepts the vulnerable versions of its own dependencies;
+  earlier versions are no longer accepted.
+- Requires `phil/safe-http` 0.2.5-alpha, which refuses a redirect from HTTPS to HTTP and keeps the secrets of an address
+  out of its error messages, and no longer accepts the vulnerable versions of its own dependencies; earlier versions are
+  no longer accepted.
+
 ## 0.1.3-alpha - 2026-11-29
 
 ### Security
