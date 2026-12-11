@@ -1,8 +1,23 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `phil/social-cards-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
+
+## 0.1.5-alpha - 2026-12-11
+
+### Security
+
+- Requires Symfony UX 3.9 (`symfony/ux-twig-component`), for its hardening of the requests the components answer;
+  earlier versions are no longer accepted.
+
+### Changed
+
+- Requires `phil/safe-http` 0.3.0-alpha, released beside this version; earlier versions are no longer accepted.
+- Accepts `phil/safe-http` 0.4, the minor version its main branch opens, as well as 0.3.
+- The development requirements accept `phil/media-bundle` 0.5, the minor version of its main branch, as well as 0.4.
 
 ## 0.1.4-alpha - 2026-12-01
 
