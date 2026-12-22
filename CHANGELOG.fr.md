@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=aa17139ed3b0c5b089eb4b5f15d51a4a04472e07e84127f0d0a3efd7704b4cd1 -->
+<!-- phil-dev source-sha256=8d866c7286df2a25b3cbc4332e21f234e06c639f415970ae84a364606877f37c -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,19 @@
 Tous les changements notables de `phil/social-cards-bundle` sont consignés dans ce fichier.
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.8-alpha - 2026-12-22
+
+### Modifié
+
+- Les dépendances de développement prennent `phil/http-cache-tags-bundle` 0.2 et `phil/media-bundle` 0.7, les versions
+  mineures publiées le 2026-12-18, et aucune plus ancienne.
+
+### Sécurité
+
+- Exige `twig/twig` 3.32.1 : la version de sécurité de Twig du 2026-12-21 corrige les avis sur les versions antérieures,
+  qui ne sont plus acceptées. Les avis corrigés : `CVE-2026-156287` (élevé), `CVE-2026-156288`, `CVE-2026-156285` et
+  `CVE-2026-156286`.
 
 ## 0.1.7-alpha - 2026-12-18
 
